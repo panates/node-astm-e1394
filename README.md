@@ -11,10 +11,10 @@ ASTM E1394 (LIS2-A2) messages and the ASTM E1381 (LIS1-A) protocol for Node.js: 
 [npm-url]: https://npmjs.org/package/@astm-e1394/core
 [downloads-image]: https://img.shields.io/npm/dm/@astm-e1394/core.svg
 [downloads-url]: https://npmjs.org/package/@astm-e1394/core
-[ci-test-image]: https://github.com/panates/astm-e1394/actions/workflows/test.yml/badge.svg
-[ci-test-url]: https://github.com/panates/astm-e1394/actions/workflows/test.yml
-[coveralls-image]: https://img.shields.io/coveralls/panates/astm-e1394/dev.svg
-[coveralls-url]: https://coveralls.io/r/panates/astm-e1394
+[ci-test-image]: https://github.com/panates/node-astm-e1394/actions/workflows/test.yml/badge.svg
+[ci-test-url]: https://github.com/panates/node-astm-e1394/actions/workflows/test.yml
+[coveralls-image]: https://img.shields.io/coveralls/panates/node-astm-e1394/dev.svg
+[coveralls-url]: https://coveralls.io/r/panates/node-astm-e1394
 
 ## Packages
 
