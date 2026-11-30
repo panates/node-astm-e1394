@@ -11,10 +11,10 @@ Record and field definitions of ASTM E1394 (LIS2-A2).
 [npm-url]: https://npmjs.org/package/@astm-e1394/dictionary
 [downloads-image]: https://img.shields.io/npm/dm/@astm-e1394/dictionary.svg
 [downloads-url]: https://npmjs.org/package/@astm-e1394/dictionary
-[ci-test-image]: https://github.com/panates/astm-e1394/actions/workflows/test.yml/badge.svg
-[ci-test-url]: https://github.com/panates/astm-e1394/actions/workflows/test.yml
-[coveralls-image]: https://img.shields.io/coveralls/panates/astm-e1394/dev.svg
-[coveralls-url]: https://coveralls.io/r/panates/astm-e1394
+[ci-test-image]: https://github.com/panates/node-astm-e1394/actions/workflows/test.yml/badge.svg
+[ci-test-url]: https://github.com/panates/node-astm-e1394/actions/workflows/test.yml
+[coveralls-image]: https://img.shields.io/coveralls/panates/node-astm-e1394/dev.svg
+[coveralls-url]: https://coveralls.io/r/panates/node-astm-e1394
 
 ## Install
 
@@ -44,4 +44,4 @@ const ours = dictionary.extend({
 
 ## License
 
-[MIT](https://github.com/panates/astm-e1394/blob/main/LICENSE)
+[MIT](https://github.com/panates/node-astm-e1394/blob/main/LICENSE)

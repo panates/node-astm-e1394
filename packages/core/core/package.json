@@ -35,7 +35,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/panates/astm-e1394.git",
+    "url": "git+https://github.com/panates/node-astm-e1394.git",
     "directory": "packages/core/core"
   },
   "publishConfig": {

@@ -11,10 +11,10 @@ Connects to laboratory instruments over serial ports for ASTM E1394 messages.
 [npm-url]: https://npmjs.org/package/@astm-e1394/serial
 [downloads-image]: https://img.shields.io/npm/dm/@astm-e1394/serial.svg
 [downloads-url]: https://npmjs.org/package/@astm-e1394/serial
-[ci-test-image]: https://github.com/panates/astm-e1394/actions/workflows/test.yml/badge.svg
-[ci-test-url]: https://github.com/panates/astm-e1394/actions/workflows/test.yml
-[coveralls-image]: https://img.shields.io/coveralls/panates/astm-e1394/dev.svg
-[coveralls-url]: https://coveralls.io/r/panates/astm-e1394
+[ci-test-image]: https://github.com/panates/node-astm-e1394/actions/workflows/test.yml/badge.svg
+[ci-test-url]: https://github.com/panates/node-astm-e1394/actions/workflows/test.yml
+[coveralls-image]: https://img.shields.io/coveralls/panates/node-astm-e1394/dev.svg
+[coveralls-url]: https://coveralls.io/r/panates/node-astm-e1394
 
 ## Install
 
@@ -75,4 +75,4 @@ const link = new AstmLink(new SerialConnection(port));
 
 ## License
 
-[MIT](https://github.com/panates/astm-e1394/blob/main/LICENSE)
+[MIT](https://github.com/panates/node-astm-e1394/blob/main/LICENSE)
